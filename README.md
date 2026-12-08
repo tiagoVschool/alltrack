@@ -1,5 +1,7 @@
 # AllTrack
 
+**Status: Early Development**
+
 AllTrack is a free, all-in-one fitness app designed to connect every part
 of your health that you can track. Nutrition, workouts, movement (GPS,
 steps, etc.), weight, body fat %, sleep and more will all be tracked and
